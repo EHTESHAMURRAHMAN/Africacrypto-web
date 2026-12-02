@@ -1,0 +1,255 @@
+How to delete your Africa Crypto account, what happens to your data, and the legal obligations that apply after deletion.
+
+Effective: April 2026 Version: 1.0 EIN: 933 835 389 Registered in: United States of America
+
+## Purpose
+
+Africa Crypto LLC ("Africa Crypto", "we", "us", or "our") is a company registered in the United States of America (EIN: 933 835 389). We operate a cryptocurrency trading platform (the "Platform") accessible via our mobile application and website, serving users across Africa.
+
+This Account Deletion Policy explains how you can request the deletion of your Africa Crypto account and associated personal data, what happens to your data upon deletion, and the legal obligations that may require us to retain certain records. This Policy is designed to comply with:
+
+Compliance With
+
+- Google Play Store Data Safety requirements
+- Applicable data protection laws in our operating jurisdictions
+- US FinCEN compliance obligations
+- AML and KYC regulations in each jurisdiction
+
+## Designation
+
+In this Policy, the Platform is referred to as "we", "us", or "our". Users and visitors of the Platform are referred to as "you", "your", or "User". Both parties together are referred to as "both parties" and individually as "a party".
+
+## Definitions
+
+The following terms shall have the meanings described below:
+
+Personal Information
+
+- Any information — recorded electronically or otherwise — that can be used independently or in combination to identify a natural person or reflect their behavioural patterns, including sensitive personal information.
+
+Sensitive Personal Information
+
+- Identity documents, biometric data, bank account details, registered address, location data, transaction information, and similar data.
+
+Data Protection Officer (DPO)
+
+- The designated individual responsible for overseeing data protection compliance.
+
+Deletion
+
+- Permanent removal of personal data from all systems so it cannot be accessed or retrieved.
+
+KYC
+
+- Know Your Customer — regulatory identity verification procedures required under anti-money laundering law.
+
+AML
+
+- Anti-Money Laundering — legal obligations to prevent the use of the Platform for financial crime.
+
+## Eligibility
+
+You may request account deletion at any time if you meet the following conditions:
+
+Eligibility Requirements
+
+- You are the registered account holder
+- Your account has no pending transactions or open disputes
+- You have completed any required withdrawal of funds prior to deletion
+- You have no outstanding obligations to Africa Crypto LLC
+
+### Age Requirement:
+
+This Platform is intended exclusively for users aged 18 years and above. We do not knowingly collect personal data from persons under the age of 18. If we discover that a minor has provided personal data without parental consent, we will promptly delete such data.
+
+## Data Protection Officer
+
+Africa Crypto has appointed a Data Protection Officer (DPO) to oversee compliance with data protection laws across our operating jurisdictions. Our primary DPO is based in Kenya, our first launch jurisdiction.
+
+Data Protection Officer
+
+Silas Akiro
+
+Kenya
+
+akirolaw@gmail.com
+
+Response Time
+
+Within 30 days
+
+For all data protection inquiries, complaints, or requests to exercise your rights.
+
+## How to Request Account Deletion
+
+You may submit an account deletion request through any of the following methods:
+
+- Open the Africa Crypto app and go to Profile → Settings
+- Tap "Delete Account" and follow the on-screen instructions
+- Alternatively, send an email to support@africacrypto.com with the subject line "Account Deletion Request"
+- Include your registered email address in the request for identity verification
+- Your request will be acknowledged and processed within 30 days of submission
+
+## What Happens to Your Data
+
+Upon successful account deletion, the following actions will be taken regarding your personal data:
+
+### 7.1 — Data That Will Be Permanently Deleted
+
+Profile & Credentials
+
+- Profile information: Name, photo, preferences
+- Login credentials: Email address, password, MPIN
+
+Device & Session
+
+- Authentication tokens
+- App activity logs
+
+Preferences & Logs
+
+- Notification settings and alert configurations
+- Marketing consent records (after 1 year per retention policy)
+- Communication logs: Support emails and feedback (after 3 years)
+
+### 7.2 — Data Retained as Required by Law
+
+The following data must be retained to comply with financial regulatory and AML obligations, even after your account is deleted.
+
+Retained (7 Years)
+
+- Transaction history — from the date of transaction (financial regulatory requirement)
+- KYC / Identity documents — from account closure (required by AML regulations)
+- Financial records — per FinCEN compliance obligations
+
+When retention periods expire and no legal obligation requires further retention, we will securely and permanently delete your personal data.
+
+## Consequences of Account Deletion
+
+Upon submission and processing of your deletion request, please be aware of the following:
+
+- You will immediately lose access to the Platform and all associated services
+- Any remaining balance or assets must be withdrawn before submitting the deletion request
+- Open trades, pending transactions, or active subscriptions will be cancelled
+- Your username and email address may not be re-used to create a new account
+- You will receive written confirmation by email once deletion is fully complete
+- Deletion is permanent and irreversible — it cannot be undone once processed
+
+### Warning:
+
+Account deletion is permanent and irreversible. Please ensure you have withdrawn all funds and resolved all open trades before submitting your request.
+
+## Data Retention
+
+We retain your personal data only for as long as necessary. Our retention periods by data category are:
+
+- Data Category — Retention Period — Reason
+- KYC / Identity Documents — 7 years post-closure — Required by AML regulations in all operating jurisdictions
+- Transaction Records — 7 years post-transaction — Financial regulatory requirement
+- Account Data — Account duration + 1 year — Routine review after account closure
+- Communication Logs (Support) — 3 years — Support and dispute resolution
+- Device and Usage Data — 12 months (rolling) — Security and analytics
+- Marketing Consent Records — Until withdrawn + 1 year — Consent compliance records
+
+When retention periods expire and no legal obligation requires further retention, we will securely and permanently delete your personal data.
+
+## Your Data Subject Rights
+
+Depending on your country of residence, you may have the following rights regarding your personal data:
+
+### Right of Access
+
+Request a copy of the personal data we hold about you
+
+### Right to Rectification
+
+Request correction of inaccurate or incomplete data
+
+### Right to Erasure
+
+Request deletion of your data, subject to legal retention obligations
+
+### Right to Object
+
+Object to processing of your data for direct marketing purposes
+
+### Right to Data Portability
+
+Receive your data in a structured, machine-readable format
+
+### Right to Withdraw Consent
+
+Withdraw consent for non-essential processing at any time
+
+### Right to Lodge a Complaint
+
+File a complaint with your national data protection authority
+
+To exercise any of these rights, contact our Data Protection Officer at akirolaw@gmail.com or email us at support@africacrypto.com. We will respond within 30 days. Some rights may be limited where we have legal obligations to retain data (e.g. AML/KYC records).
+
+## Security of Personal Data
+
+We implement the following technical and organisational measures to protect your personal data:
+
+Physical
+
+- Personal data records stored in secure, access-controlled locations
+
+Electronic
+
+- Data stored on systems with strict access controls and login restrictions
+
+Technical
+
+- SSL/TLS encryption for all data in transit
+- Encryption at rest for sensitive data
+
+Administrative
+
+- Only authorised Africa Crypto personnel may access personal data, subject to internal confidentiality obligations
+
+Network
+
+- All servers protected by enterprise-grade firewalls and intrusion detection systems
+
+Despite these measures, no internet transmission is guaranteed to be 100% secure. If you discover a security vulnerability in our Platform, please report it immediately to support@africacrypto.com.
+
+## Amendments to this Policy
+
+Africa Crypto reserves the right to update this Account Deletion Policy at any time. When material changes are made, we will:
+
+How We'll Notify You
+
+- Publish the updated Policy with a new effective date
+- Notify you via in-app notification or email at least 14 days before changes take effect
+- Where required by law, obtain fresh consent for new types of processing
+
+Your continued use of the Platform after the effective date of an updated Policy constitutes your acceptance of the revised terms. If you do not agree with any changes, please discontinue use of the Platform and contact us to delete your account.
+
+## Contact and Communication
+
+For all account deletion and privacy-related inquiries, please use the following official channels only:
+
+General Support
+
+Africa Crypto Support
+
+support@africacrypto.com
+
+Data Protection Officer
+
+Silas Akiro
+
+Kenya
+
+akirolaw@gmail.com
+
+Official Announcements are posted exclusively on the Platform or sent to your registered email. Africa Crypto will not be liable for any loss arising from reliance on communications received through unofficial channels. If you receive any suspicious communication claiming to be from Africa Crypto, report it immediately to support@africacrypto.com .
+
+## Limitation of Liability
+
+While Africa Crypto implements robust security measures as described in Article 11, no system connected to the internet can be guaranteed to be completely secure. Africa Crypto shall not be held liable for any loss or damage arising from unauthorized access to your personal data where such access occurs despite our reasonable security measures and without fault on our part.
+
+We will promptly notify you and relevant authorities in the event of a data breach as required by applicable law.
+
+Africa Crypto LLC | EIN: 933 835 389 | United States of America DPO: Silas Akiro | akirolaw@gmail.com | Kenya support@africacrypto.com | africacryptoexchange.com/privacy

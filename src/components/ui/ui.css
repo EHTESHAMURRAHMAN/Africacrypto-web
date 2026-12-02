@@ -1,0 +1,64 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-dark {
+  display: none;
+}
+
+[data-theme='dark'] .logo-light {
+  display: none;
+}
+
+[data-theme='dark'] .logo-dark {
+  display: block;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--text);
+}
+
+.logo-text strong {
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.footer .logo-img {
+  height: 52px;
+}
+
+.footer .logo-text {
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  .logo-img {
+    height: 46px;
+  }
+  .logo-text {
+    font-size: 16px;
+  }
+}
+
+.coin-icon {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid;
+  font-weight: 800;
+  flex-shrink: 0;
+  letter-spacing: -0.03em;
+}

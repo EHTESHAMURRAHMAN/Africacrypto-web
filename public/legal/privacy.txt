@@ -1,0 +1,372 @@
+How Africa Crypto LLC collects, uses, protects, and respects your personal data across our platform.
+
+Effective: April 2026 Version: 1.0 EIN: 933 835 389 Registered in: United States of America
+
+## Purpose and Basis
+
+Africa Crypto LLC ("Africa Crypto", "we", "us", or "our") is a company registered in the United States of America (EIN: 933 835 389). We operate a cryptocurrency trading platform (the "Platform") accessible via our mobile application and website, serving users across Africa.
+
+This Privacy Policy explains what personal data we collect, why we collect it, how we use it, and the rights you have over your data. This Policy is designed to comply with:
+
+Compliance With
+
+- Google Play Store Data Safety requirements
+- Applicable data protection laws in our operating jurisdictions
+- US FinCEN compliance obligations
+- AML and KYC regulations in each jurisdiction
+
+## Designation
+
+In this Policy, the Platform is referred to as "we", "us", or "our". Users and visitors of the Platform are referred to as "you", "your", or "User". Both parties together are referred to as "both parties" and individually as "a party".
+
+## Definitions
+
+The following terms shall have the meanings described below:
+
+Personal Information
+
+- Any information — recorded electronically or otherwise — that can be used independently or in combination to identify a natural person or reflect their behavioural patterns, including sensitive personal information.
+
+Sensitive Personal Information
+
+- Identity documents, biometric data, bank account details, registered address, location data, transaction information, and similar data.
+
+Data Protection Officer (DPO)
+
+- The designated individual responsible for overseeing data protection compliance.
+
+Deletion
+
+- Permanent removal of personal data from all systems so it cannot be accessed or retrieved.
+
+KYC
+
+- Know Your Customer — regulatory identity verification procedures required under anti-money laundering law.
+
+AML
+
+- Anti-Money Laundering — legal obligations to prevent the use of the Platform for financial crime.
+
+## Scope of Application
+
+This Policy applies to all Users of the Africa Crypto mobile application (Android and iOS) and the Africa Crypto website. Users in all operating jurisdictions must comply with this Policy alongside the applicable laws of their country or region.
+
+### Age Requirement:
+
+This Platform is intended exclusively for users aged 18 years and above. We do not knowingly collect personal data from persons under the age of 18. If we discover that a minor has provided personal data without parental consent, we will promptly delete such data.
+
+## Data Protection Officer
+
+Africa Crypto has appointed a Data Protection Officer (DPO) to oversee compliance with data protection laws across our operating jurisdictions. Our primary DPO is based in Kenya, our first launch jurisdiction.
+
+Data Protection Officer
+
+Silas Akiro
+
+Kenya
+
+akirolaw@gmail.com
+
+Response Time
+
+Within 30 days
+
+For all data protection inquiries, complaints, or requests to exercise your rights.
+
+## User Consent and Authorization
+
+We obtain your explicit consent before collecting your personal data. Consent is obtained through:
+
+Consent Methods
+
+- A clearly worded consent checkbox at registration (not implied by visiting the app)
+- Separate opt-in consent for marketing communications
+- In-app permission dialogs before accessing camera, biometrics, or location
+
+You may withdraw your consent at any time by contacting us at support@africacrypto.com. Withdrawal of consent does not affect the lawfulness of processing carried out before withdrawal. Note that withdrawal of consent for certain data (e.g. KYC data) may prevent us from providing our services to you.
+
+## Information We Collect
+
+We collect the following categories of personal data:
+
+### 7.1 — Identity & KYC Information
+
+Personal Details
+
+- Full name, date of birth
+- Nationality, gender
+
+Identity Documents
+
+- Government-issued ID (Passport, National ID, Driver's License)
+- Passport number, driver's license details, Tax ID
+- Visa information
+
+Biometric & Other
+
+- Facial data, signature, photographs
+- Utility bills
+- Any other document required by AML law
+
+### 7.2 — Contact & Service Information
+
+Contact
+
+- Phone number, email address
+- Home address, postal address
+- Account credentials (username/password stored encrypted)
+
+### 7.3 — Financial Information
+
+Financial
+
+- Bank account details
+- Payment card primary account number (PAN)
+- Account assets, transaction history
+- Trading data, tax identification
+
+### 7.4 — Transaction Information
+
+Transactions
+
+- Recipient name, your name
+- Transaction amount, timestamp
+- Wallet addresses
+
+### 7.5 — Device Information
+
+Device
+
+- Brand, model, manufacturer, OS version, software version
+- Carrier, network type, system language, locale
+
+Identifiers
+
+- OAID, Android ID, Advertising ID (fraud prevention only)
+- Battery status, gyroscope and accelerometer data
+- SSID (Wi-Fi network name, security purposes only)
+
+### Note:
+
+We collect device identifiers solely for fraud prevention, security, and regulatory compliance. We do not use them for advertising profiling without your separate consent.
+
+### 7.6 — Biometric Data
+
+If you enable biometric login (fingerprint or face recognition), this authentication is processed entirely on your device by your device's operating system. Africa Crypto does not store, access, transmit, or retain your biometric data on our servers at any time.
+
+### 7.7 — Usage & Behavioural Data
+
+Usage
+
+- Pages visited, links clicked, search history within the app
+- Tap records, scroll position, key events, crash logs
+- Session duration, feature usage patterns
+
+### 7.8 — Communications
+
+Communications
+
+- Feedback, support emails, app ratings, comments
+- Survey responses provided to our support or research team
+
+### 7.9 — Location Data
+
+Location
+
+- Broad geographic location (country/city level) for regulatory compliance
+- Precise location only if you grant specific permission — used for fraud detection
+
+## Device Permissions
+
+Our app requests the following device permissions. Each permission is only requested when you use the relevant feature — not on first launch. You may revoke any permission at any time through your device settings.
+
+- Camera Required for QR code scanning and KYC document upload
+- Biometric / Fingerprint Required for biometric login (optional feature, processed on-device only)
+- Storage / Media Images Required to upload KYC documents from your gallery
+- Internet Required for all platform services
+
+Declining any permission will only disable the specific feature associated with that permission and will not affect unrelated app functionality.
+
+## How We Use Your Information
+
+We use your personal data only for the following lawful purposes:
+
+Core Services
+
+- To provide, maintain, and improve our cryptocurrency trading services
+- To verify your identity in compliance with KYC and AML obligations
+- To process transactions and maintain accurate financial records
+
+Security & Compliance
+
+- To detect, prevent, and investigate fraud, money laundering, and unauthorized access
+- To comply with legal obligations, court orders, and regulatory requirements
+- To share anonymized, aggregated statistics with government agencies where required
+
+Communications
+
+- To send transactional notifications (account activity, security alerts)
+- To send marketing communications — only with your separate, explicit consent
+- To analyze platform usage and improve user experience
+
+## Data Retention
+
+We retain your personal data only for as long as necessary. Our retention periods by data category are:
+
+- Data Category — Retention Period — Reason
+- KYC / Identity Documents — 7 years post-closure — Required by AML regulations in all operating jurisdictions
+- Transaction Records — 7 years post-transaction — Financial regulatory requirement
+- Account Data — Account duration + 1 year — Routine review after account closure
+- Communication Logs (Support) — 3 years — Support and dispute resolution
+- Device and Usage Data — 12 months (rolling) — Security and analytics
+- Marketing Consent Records — Until withdrawn + 1 year — Consent compliance records
+
+When retention periods expire and no legal obligation requires further retention, we will securely and permanently delete your personal data.
+
+## Disclosure to Third Parties
+
+### We do not sell your personal data.
+
+We may share your data with the following categories of third parties only where necessary:
+
+Permitted Recipients
+
+- Africa Crypto Affiliates — for service delivery within our corporate group
+- Identity Verification Partners (e.g. World-Check) — for KYC compliance
+- Blockchain Data Analysts — to detect prohibited activity on public networks
+- Financial Institutions — to process fiat currency withdrawals and deposits
+- Regulatory Authorities — when required by law, court order, or AML obligations
+- Cloud & Infrastructure Providers — for secure data storage and app operation
+- Analytics Providers — de-identified usage data only, to improve app performance
+
+All third parties are contractually required to maintain the confidentiality of your data and may not use it for any purpose not agreed upon by all parties.
+
+## Cookies and Tracking Technologies
+
+When you use the Platform via a web browser, we use cookies and similar technologies (pixel tags, browser fingerprinting) to:
+
+Purpose of Cookies
+
+- Record platform performance and monitor advertising effectiveness via Google Analytics
+- Remember your preferences and settings
+- Detect and prevent fraud
+
+Cookies collect anonymous, aggregated statistics and do not directly contain personal data. You may disable cookies through your browser settings, though some platform features may not function correctly if you do so.
+
+Our mobile app does not use browser cookies but may use equivalent device-level identifiers as described in Article 7.5.
+
+## Security of Personal Data
+
+We implement the following technical and organisational measures to protect your personal data:
+
+Physical
+
+- Personal data records stored in secure, access-controlled locations
+
+Electronic
+
+- Data stored on systems with strict access controls and login restrictions
+
+Technical
+
+- SSL/TLS encryption for all data in transit
+- Encryption at rest for sensitive data
+
+Administrative
+
+- Only authorised Africa Crypto personnel may access personal data, subject to internal confidentiality obligations
+
+Network
+
+- All servers protected by enterprise-grade firewalls and intrusion detection systems
+
+Despite these measures, no internet transmission is guaranteed to be 100% secure. If you discover a security vulnerability in our Platform, please report it immediately to support@africacrypto.com.
+
+## Your Data Subject Rights
+
+Depending on your country of residence, you may have the following rights regarding your personal data:
+
+### Right of Access
+
+Request a copy of the personal data we hold about you
+
+### Right to Rectification
+
+Request correction of inaccurate or incomplete data
+
+### Right to Erasure
+
+Request deletion of your data, subject to legal retention obligations
+
+### Right to Object
+
+Object to processing of your data for direct marketing purposes
+
+### Right to Data Portability
+
+Receive your data in a structured, machine-readable format
+
+### Right to Withdraw Consent
+
+Withdraw consent for non-essential processing at any time
+
+### Right to Lodge a Complaint
+
+File a complaint with your national data protection authority
+
+To exercise any of these rights, contact our Data Protection Officer at akirolaw@gmail.com or email us at support@africacrypto.com. We will respond within 30 days. Some rights may be limited where we have legal obligations to retain data (e.g. AML/KYC records).
+
+## Account Deletion
+
+You may request deletion of your Africa Crypto account at any time by contacting support@africacrypto.com. Upon account deletion:
+
+Upon Deletion
+
+- You will immediately lose access to the Platform and all associated services
+- KYC documents and transaction records will be retained for 7 years as required by AML law
+- All other personal data will be permanently deleted within 30 days of your request
+- You will receive written confirmation once deletion is complete
+
+## Third-Party Websites and Links
+
+Our Platform may contain links to third-party websites or partner services. Africa Crypto is not responsible for the privacy practices or content of such third-party sites. We encourage you to review the privacy policies of any third-party site you visit. Your interactions with third-party services are governed solely by their own policies.
+
+## Amendments to this Policy
+
+Africa Crypto reserves the right to update this Privacy Policy at any time. When material changes are made, we will:
+
+How We'll Notify You
+
+- Publish the updated Policy with a new effective date
+- Notify you via in-app notification or email at least 14 days before changes take effect
+- Where required by law, obtain fresh consent for new types of processing
+
+Your continued use of the Platform after the effective date of an updated Policy constitutes your acceptance of the revised terms. If you do not agree with any changes, please discontinue use of the Platform and contact us to delete your account.
+
+## Contact and Communication
+
+For all privacy-related inquiries, please use the following official channels only:
+
+General Support
+
+Africa Crypto Support
+
+support@africacrypto.com
+
+Data Protection Officer
+
+Silas Akiro
+
+Kenya
+
+akirolaw@gmail.com
+
+Official Announcements are posted exclusively on the Platform or sent to your registered email. Africa Crypto will not be liable for any loss arising from reliance on communications received through unofficial channels. If you receive any suspicious communication claiming to be from Africa Crypto, report it immediately to support@africacrypto.com .
+
+## Limitation of Liability
+
+While Africa Crypto implements robust security measures as described in Article 13, no system connected to the internet can be guaranteed to be completely secure. Africa Crypto shall not be held liable for any loss or damage arising from unauthorized access to your personal data where such access occurs despite our reasonable security measures and without fault on our part.
+
+We will promptly notify you and relevant authorities in the event of a data breach as required by applicable law.
+
+Africa Crypto LLC | EIN: 933 835 389 | United States of America DPO: Silas Akiro | akirolaw@gmail.com | Kenya support@africacrypto.com | africacryptoexchange.com/privacy
