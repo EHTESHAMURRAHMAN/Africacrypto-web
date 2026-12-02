@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
-import TopBar from './TopBar'
+// import TopBar from './TopBar'
 import Navbar from './Navbar'
 import Footer from './Footer'
 
@@ -13,7 +13,7 @@ export default function Layout() {
 
   return (
     <>
-      <TopBar />
+      {/* <TopBar /> */}
       <Navbar />
       <main>
         <Outlet />

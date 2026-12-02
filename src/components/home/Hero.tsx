@@ -1,5 +1,5 @@
 import SmartLink from '../ui/SmartLink'
-import { HiArrowRight, HiShieldCheck, HiLightningBolt, HiCurrencyDollar } from 'react-icons/hi'
+import { HiArrowRight, HiShieldCheck, HiLightningBolt, HiClock } from 'react-icons/hi'
 import CoinIcon from '../ui/CoinIcon'
 import Sparkline from '../ui/Sparkline'
 import { formatPrice, type Ticker } from '../../hooks/useTickers'
@@ -22,7 +22,7 @@ export default function Hero({ tickers, live }: { tickers: Ticker[]; live: boole
             Crypto made simple for <span className="text-gradient">every African home</span>
           </h1>
           <p className="hero-sub">
-                        Buy, sell and trade crypto, pay anyone instantly, and deposit or withdraw in your local currency. All from one secure app.
+                                    Buy, sell and trade crypto and send it to anyone instantly. All from one secure app.
           </p>
           <div className="hero-ctas">
             <SmartLink to={EXCHANGE_URL} className="btn btn-primary btn-lg">
@@ -35,7 +35,7 @@ export default function Hero({ tickers, live }: { tickers: Ticker[]; live: boole
           <div className="hero-trust">
             <span><HiShieldCheck /> Proof of reserves</span>
             <span><HiLightningBolt /> Instant transfers</span>
-            <span><HiCurrencyDollar /> Local currency</span>
+            <span><HiClock /> 24/7 access</span>
           </div>
         </div>
         <div className="hero-visual">
@@ -83,8 +83,8 @@ export default function Hero({ tickers, live }: { tickers: Ticker[]; live: boole
           <div className="float-card float-a">
             <span className="icon-badge green"><HiLightningBolt /></span>
             <div>
-              <strong>KES 25,000 sent</strong>
-              <span>0% fee · 2 seconds</span>
+              <strong>500 USDT sent</strong>
+              <span>Delivered in seconds</span>
             </div>
           </div>
           <div className="float-card float-b">
