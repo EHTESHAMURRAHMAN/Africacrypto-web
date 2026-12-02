@@ -1134,3 +1134,79 @@
     padding: 26px 22px;
   }
 }
+.faq-a p {
+  margin: 0;
+}
+
+.faq-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--tile);
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+
+.faq-source:hover {
+  background: rgba(var(--brand-rgb), 0.18);
+}
+
+.contact-card .contact-link {
+  word-break: break-all;
+}
+
+.support-docs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-top: 40px;
+}
+
+.support-docs > span {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.support-docs > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.support-docs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.support-docs a:hover {
+  color: var(--brand);
+  border-color: rgba(var(--brand-rgb), 0.4);
+}
+
+.support-docs a svg {
+  color: var(--brand);
+}
+
+.support-warning {
+  text-align: center;
+}

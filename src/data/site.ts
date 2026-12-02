@@ -104,3 +104,44 @@ export const legacyRedirects: Record<string, string> = {
   '/Risk_Discloser.aspx': '/legal/risk-disclosure',
   '/DeletationPolicy.aspx': '/legal/account-deletion'
 }
+export type Country = { name: string; code: string }
+
+export const liveCountries: Country[] = [{ name: 'Kenya', code: 'ke' }]
+
+export const targetedCountries: Country[] = [
+  { name: 'Algeria', code: 'dz' },
+  { name: 'Angola', code: 'ao' },
+  { name: 'Benin', code: 'bj' },
+  { name: 'Botswana', code: 'bw' },
+  { name: 'Burkina Faso', code: 'bf' },
+  { name: 'Cameroon', code: 'cm' },
+  { name: 'Cape Verde', code: 'cv' },
+  { name: 'Chad', code: 'td' },
+  { name: 'Comoros', code: 'km' },
+  { name: 'Djibouti', code: 'dj' },
+  { name: 'Egypt', code: 'eg' },
+  { name: 'Eritrea', code: 'er' },
+  { name: 'Gabon', code: 'ga' },
+  { name: 'Gambia', code: 'gm' },
+  { name: 'Ghana', code: 'gh' },
+  { name: 'Guinea', code: 'gn' },
+  { name: 'Guinea-Bissau', code: 'gw' },
+  { name: 'Liberia', code: 'lr' },
+  { name: 'Mali', code: 'ml' },
+  { name: 'Mauritius', code: 'mu' },
+  { name: 'Morocco', code: 'ma' },
+  { name: 'Mozambique', code: 'mz' },
+  { name: 'Namibia', code: 'na' },
+  { name: 'Niger', code: 'ne' },
+  { name: 'Nigeria', code: 'ng' },
+  { name: 'Rwanda', code: 'rw' },
+  { name: 'Senegal', code: 'sn' },
+  { name: 'Seychelles', code: 'sc' },
+  { name: 'Sierra Leone', code: 'sl' },
+  { name: 'Tanzania', code: 'tz' },
+  { name: 'Togo', code: 'tg' },
+  { name: 'Tunisia', code: 'tn' },
+  { name: 'Uganda', code: 'ug' },
+  { name: 'Zambia', code: 'zm' },
+  { name: 'Zimbabwe', code: 'zw' }
+]

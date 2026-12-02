@@ -62,3 +62,11 @@
   flex-shrink: 0;
   letter-spacing: -0.03em;
 }
+
+.flag-img {
+  display: inline-block;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(var(--overlay-rgb), 0.12);
+}
